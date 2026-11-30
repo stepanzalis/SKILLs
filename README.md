@@ -7,13 +7,13 @@ Personal skills and engineering principles for Claude Code. Skills are mine or s
 Pick individual skills:
 
 ```sh
-npx skills add stepanzalis/sz-skills
+npx skills add stepanzalis/SKILLs
 ```
 
 Install every skill in the repo:
 
 ```sh
-npx skills add stepanzalis/sz-skills --all
+npx skills add stepanzalis/SKILLs --all
 ```
 
 ## Usage
