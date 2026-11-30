@@ -106,4 +106,4 @@ Validate before committing:
 ./scripts/link.sh
 ```
 
-Symlinks each skill into `~/.claude/skills` so edits in this repo apply immediately without reinstalling. Existing entries with the same name are skipped. Set `CLAUDE_SKILLS_DIR` to link to a different directory.
+Symlinks each skill into `~/.claude/skills` and any other `~/.claude-*/skills` profiles so edits in this repo apply immediately across all accounts without reinstalling. Existing entries with the same name are skipped. Set `CLAUDE_SKILLS_DIR` to target a single custom directory.
