@@ -1,6 +1,6 @@
-# sz-skills
+# SKILLs
 
-Personal skills and engineering principles for Claude Code.
+Personal skills and engineering principles for Claude Code. Skills are mine or stolen from multiple sources. 
 
 ## Install
 
