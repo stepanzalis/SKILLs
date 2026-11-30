@@ -56,6 +56,7 @@ Skills fall into two groups:
 | [`to-prd`](skills/to-prd/SKILL.md) | Turn rough notes, tickets, or transcripts into a crisp PRD with acceptance criteria and open questions. |
 | [`answer-open-questions`](skills/answer-open-questions/SKILL.md) | Answer a list of open questions with 1–3 distinct options and one clear recommendation each. |
 | [`prompt-simplifier`](skills/prompt-simplifier/SKILL.md) | Simplify complex prompts, rules, or workflows while preserving behavior and flagging ambiguity. |
+| [`grill-me`](skills/grill-me/SKILL.md) | Stress-test a plan or design through rounds of numbered questions, each with a recommended answer. |
 | [`learn`](skills/learn/SKILL.md) | Extract one reusable pattern from the current session and draft a new skill after confirmation. |
 
 ### Principles (manual `/principle-*`)
